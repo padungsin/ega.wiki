@@ -116,7 +116,7 @@ sudo sh /opt/teiid/bin/add-user.sh -up /opt/teiid/standalone/configuration/https
             ...
             <server name="default-server">
                 ..
-<http-listener name="default" socket-binding="http" redirect-socket="https"/>
+    <http-listener name="default" socket-binding="http" redirect-socket="https"/>
                 <https-listener name="default-https" security-realm="httpsRealm" socket-binding="https"/>
                 ...
 	</server>
