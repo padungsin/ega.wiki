@@ -129,7 +129,7 @@ sudo cp -r /vagrant_data/teiid/modules/* /opt/teiid/modules/
 
 ### Add JDBC Driver
                 <drivers>
-..
+    ..
                     <driver name="teiid" module="org.jboss.teiid.client">
                         <driver-class>org.teiid.jdbc.TeiidDriver</driver-class>
                         <xa-datasource-class>org.teiid.jdbc.TeiidDataSource</xa-datasource-class>
